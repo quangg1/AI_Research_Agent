@@ -6,6 +6,8 @@
 &nbsp;![React](https://img.shields.io/badge/web-React%20%C2%B7%20Vite%20%C2%B7%20TS-61dafb)
 &nbsp;![Tests](https://img.shields.io/badge/tests-549%20passing-brightgreen)
 
+> Tiếng Việt: [README.vi.md](README.vi.md)
+
 **Kiln** turns a hard LLM-systems question — "vLLM or TensorRT-LLM for this workload?", "does RAG need a vector DB here?" — into a **cited decision memo**: claims, quotes, contradictions, and an explicit confidence score, or an honest "insufficient evidence" instead of a confident guess.
 
 It is not a chatbot wrapper. It's a **budgeted LangGraph state machine**: a critic that gates on measured coverage (not the model's own "looks done"), a citation-integrity pipeline that checks every number against the source that supposedly measured it, and human-approval checkpoints before anything publishes. The interesting engineering is almost entirely in making a non-deterministic LLM pipeline behave like a system with guarantees — bounded cost, no infinite loops, no fabricated citations, no confident nonsense.

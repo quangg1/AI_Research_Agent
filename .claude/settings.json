@@ -1,4 +1,10 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(MSYS_NO_PATHCONV=1 docker logs ai_research_agent-agent-1 --since 48h)"
+    ]
+  },
   "hooks": {
     "PostToolUse": [
       {
